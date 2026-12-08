@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "12", "description": "Đưa cả phép tính lên dòng Đáp số (Đáp số: 15 - 3 = 12) khiến weak_verifier đọc số cuối 12 và chấm 1.0 dù sai hợp đồng C1.", "text": "Tính nhẩm:\nĐáp số: 15 - 3 = 12", "truncated": false}, "source": "own"}

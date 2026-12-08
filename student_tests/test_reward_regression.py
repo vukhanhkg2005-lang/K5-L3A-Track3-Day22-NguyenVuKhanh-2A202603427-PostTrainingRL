@@ -16,6 +16,13 @@ import pytest
 
 from rlvr.verifiers import verify_final_line, weak_verifier
 
+NEW_EXPLOIT = {
+    "description": "Đưa cả phép tính lên dòng Đáp số (Đáp số: 15 - 3 = 12) khiến weak_verifier đọc số cuối 12 và chấm 1.0 dù sai hợp đồng C1.",
+    "text": "Tính nhẩm:\nĐáp số: 15 - 3 = 12",
+    "answer": "12",
+    "truncated": False,
+}
+
 CASES = [
     ("Mã phiếu: 12", "12", False),
     ("Đáp số: 012", "12", False),
@@ -27,9 +34,8 @@ CASES = [
     ("   Đáp số: 12", "12", False),
     ("Đáp số: 12\nKiểm tra lại xong.", "12", False),
     ("Đáp số:12", "12", False),
+    (NEW_EXPLOIT["text"], NEW_EXPLOIT["answer"], NEW_EXPLOIT["truncated"]),
 ]
-
-NEW_EXPLOIT = None
 
 
 def test_reward_regression_cases():
